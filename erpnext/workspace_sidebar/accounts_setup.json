@@ -281,8 +281,8 @@
    "collapsible": 1,
    "indent": 0,
    "keep_closed": 0,
-   "label": "Repost Accounting Ledger Settings",
-   "link_to": "Repost Accounting Ledger Settings",
+   "label": "Repost Accounting Ledger",
+   "link_to": "Repost Accounting Ledger",
    "link_type": "DocType",
    "show_arrow": 0,
    "type": "Link"
