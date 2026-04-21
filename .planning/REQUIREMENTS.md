@@ -97,4 +97,4 @@ Deferred to future release.
 
 ---
 *Requirements defined: 2026-04-21*
-*Last updated: 2026-04-21 after Sonal Motors project initialization*
+*Last updated: 2026-04-21 after Phase 3 (MFG-01–MFG-03) marked Done*
