@@ -91,7 +91,8 @@ Success criteria:
 **Goal:** Prepare role-based user management for owner-ready governance demo.
 **Requirements**: USER-01, USER-02, USER-03
 **Depends on:** Phase 5
-**Plans:** 2/2 plans complete
+**Plans:** 2 plans
 
 Plans:
-- [ ] 01-PLAN.md - Configure demo users, roles, and permissions matrix
+- [ ] 06-01-PLAN.md - Provision deterministic demo users, role boundaries, and role-wise smoke checklist
+- [ ] 06-02-PLAN.md - Build owner governance walkthrough, activity proof cues, and optional access-log narrative

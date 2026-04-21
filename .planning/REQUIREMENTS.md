@@ -42,8 +42,10 @@ Requirements for initial owner/demo release.
 
 ### User Management and Permissions
 
-- [ ] **USER-01**: Admin can create demo users for Sales, Stores, Manufacturing, and Accounts roles
-- [ ] **USER-02**: Role-based permissions are configured so each demo user sees only relevant workflows
+- [x] **USER-01
+**: Admin can create demo users for Sales, Stores, Manufacturing, and Accounts roles
+- [x] **USER-02
+**: Role-based permissions are configured so each demo user sees only relevant workflows
 - [ ] **USER-03**: Owner/admin user can review user activity trail and access boundaries for audit confidence
 
 ## v2 Requirements
