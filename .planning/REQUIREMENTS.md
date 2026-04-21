@@ -24,9 +24,9 @@ Requirements for initial owner/demo release.
 
 ### Stock and Manufacturing Story
 
-- [ ] **MFG-01**: Demo data includes Sonal-aligned motor and accessory item groups
-- [ ] **MFG-02**: At least one flagship motor BOM is available for demonstration
-- [ ] **MFG-03**: Stock movement impact is visible in standard stock reports
+- [x] **MFG-01**: Demo data includes Sonal-aligned motor and accessory item groups
+- [x] **MFG-02**: At least one flagship motor BOM is available for demonstration
+- [x] **MFG-03**: Stock movement impact is visible in standard stock reports
 
 ### Buying and Accounts Story
 
@@ -77,9 +77,9 @@ Deferred to future release.
 | FLOW-04 | Phase 2 | Pending |
 | FLOW-05 | Phase 2 | Pending |
 | FLOW-06 | Phase 2 | Pending |
-| MFG-01 | Phase 3 | Pending |
-| MFG-02 | Phase 3 | Pending |
-| MFG-03 | Phase 3 | Pending |
+| MFG-01 | Phase 3 | Done |
+| MFG-02 | Phase 3 | Done |
+| MFG-03 | Phase 3 | Done |
 | BUY-01 | Phase 4 | Pending |
 | ACC-01 | Phase 4 | Pending |
 | ACC-02 | Phase 4 | Pending |

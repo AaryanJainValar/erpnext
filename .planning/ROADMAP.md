@@ -44,6 +44,10 @@ Success criteria:
 2. At least one flagship BOM is presentation-ready.
 3. Stock impact can be shown in standard ERP reports.
 
+Plans:
+- [x] 03-01-PLAN.md - Execute item groups/items seeding and submitted default BOM readiness
+- [x] 03-02-PLAN.md - Complete stock movement proof and report narrative
+
 ### Phase 4: Buying and Accounts Readiness
 Goal: Show procurement and financial control confidence to owner.
 Requirements: BUY-01, ACC-01, ACC-02
