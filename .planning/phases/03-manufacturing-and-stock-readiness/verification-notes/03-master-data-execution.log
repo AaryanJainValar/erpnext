@@ -7,3 +7,13 @@ TASK1_SETUP_RESULTS={"item_groups":[{"name":"Finished Motors","parent_item_group
 TASK1_GROUP_VERIFY=[{"name":"Accessories","parent_item_group":"All Item Groups"},{"name":"Agriculture Motors","parent_item_group":"Finished Motors"},{"name":"Domestic/Utility Motors","parent_item_group":"Finished Motors"},{"name":"Finished Motors","parent_item_group":"All Item Groups"},{"name":"Industrial Motors","parent_item_group":"Finished Motors"},{"name":"Spare Parts","parent_item_group":"All Item Groups"}]
 TASK1_ITEM_VERIFY=[{"item_code":"ACC-HOUSING-001","item_group":"Accessories","is_stock_item":1},{"item_code":"ACC-TERMINAL-001","item_group":"Accessories","is_stock_item":1},{"item_code":"FM-IND-001","item_group":"Industrial Motors","is_stock_item":1},{"item_code":"SPR-BEARING-6204","item_group":"Spare Parts","is_stock_item":1},{"item_code":"SPR-ROTOR-001","item_group":"Spare Parts","is_stock_item":1},{"item_code":"SPR-SHAFT-001","item_group":"Spare Parts","is_stock_item":1},{"item_code":"SPR-STATOR-001","item_group":"Spare Parts","is_stock_item":1}]
 
+[TASK 2] Submitted default BOM setup
+TASK2_BOM_STATE={"bom_name":"BOM-FM-IND-001-001","state":"created"}
+TASK2_BOM_VERIFY=[{"name":"BOM-FM-IND-001-001","item":"FM-IND-001","is_default":1,"is_active":1,"docstatus":1}]
+TASK2_BOM_ITEMS=[{"item_code":"SPR-ROTOR-001","qty":1.0},{"item_code":"SPR-STATOR-001","qty":1.0},{"item_code":"SPR-SHAFT-001","qty":1.0},{"item_code":"SPR-BEARING-6204","qty":1.0},{"item_code":"ACC-HOUSING-001","qty":1.0},{"item_code":"ACC-TERMINAL-001","qty":1.0}]
+TASK2_DEFAULT_BOM_LINK={"item_code":"FM-IND-001","default_bom":"BOM-FM-IND-001-001"}
+
+Verification markers:
+- BOM-FM-IND-001-001 docstatus=1 is_default=1 is_active=1
+- default_bom linkage present on FM-IND-001
+
