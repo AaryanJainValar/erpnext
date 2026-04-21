@@ -14,6 +14,23 @@
 
 ---
 
+## Live owner pre-flight matrix (FLOW-01 to FLOW-06)
+
+Use this matrix before the session. For each step: one retry only, then switch to the backup document and continue.
+
+| Flow | Live step goal | Prerequisites before going live | One-retry fallback trigger | Backup document placeholder | Presenter pacing checkpoint |
+|---|---|---|---|---|---|
+| FLOW-01 | Create Quotation | Customer, flagship item, taxes, naming prefix ready | Quotation save/submit fails after one correction | `QT-BKP-SM-LL-YYYYMMDD-01` | 0-3 min: confirm demand capture value |
+| FLOW-02 | Convert to Sales Order | Submitted Quotation, delivery date, warehouse context | Conversion or submit blocked after one correction | `SO-BKP-SM-LL-YYYYMMDD-01` | 3-6 min: confirm commercial commitment value |
+| FLOW-03 | Create/execute Work Order | Default BOM, WIP+FG warehouses, item defaults, submitted SO | WO create/submit or execution proof fails after one correction | `WO-BKP-SM-LL-YYYYMMDD-01` | 6-11 min: confirm production execution and stock impact value |
+| FLOW-04 | Create Delivery Note | Submitted SO/WO context, dispatch warehouse, deliverable qty | DN create/submit fails after one correction | `DN-BKP-SM-LL-YYYYMMDD-01` | 11-15 min: confirm dispatch accountability value |
+| FLOW-05 | Create Sales Invoice | Submitted DN or SO billable state, tax template, receivable account | SI create/submit fails after one correction | `SI-BKP-SM-LL-YYYYMMDD-01` | 15-19 min: confirm billed revenue visibility value |
+| FLOW-06 | Record Payment Entry | Submitted SI with outstanding amount, payment mode/account mapped | Payment create/submit or allocation fails after one correction | `PE-BKP-SM-LL-YYYYMMDD-01` | 19-23 min: confirm cash collection and closure value |
+
+20+ minute rule: do not rush transitions; pause at each pacing checkpoint for one business-language value statement before moving to the next flow.
+
+---
+
 ## 2. Company master setup (checklist)
 
 - [ ] **Company** — name: e.g. “Demo Motors Pvt Ltd” or “Sonal Demo” (not trademark-infringing if public).  
