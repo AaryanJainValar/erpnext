@@ -46,11 +46,32 @@ If any live step fails, allow one corrective retry only. If it still fails, imme
 - **Live action:**
   - Confirm BOM, quantity, WIP warehouse, FG warehouse
   - Keep reference family `SM-LL-YYYYMMDD-01`
-  - Save Work Order
-- **Expected output/status:** Work Order is created and linked to Sales Order for manufacturing execution
+  - Save and Submit Work Order
+- **Expected output/status:** Work Order reaches `Submitted` and remains linked to Sales Order for manufacturing execution
 - **Owner-language callout:** "This is where sales commitment becomes shop-floor action, so planning and production stay connected."
 - **Fallback trigger:** Work Order creation blocked by BOM or warehouse validation after one correction retry
 - **Backup handoff:** Open pre-created backup work order `WO-BKP-SM-LL-YYYYMMDD-01`, confirm linkage to the same sales context, proceed with manufacturing proof sequence
+
+## Manufacturing pre-flight checks (must pass before Step 3 live submit)
+
+- Item has active default BOM
+- Work Order has WIP warehouse selected (required before submit)
+- Work Order has FG warehouse selected (required before submit)
+- Source item defaults are valid for planned quantity
+- Backup Work Order `WO-BKP-SM-LL-YYYYMMDD-01` is already submitted and tied to same item/customer demand context
+
+## FLOW-03 real execution proof (not status-only)
+
+After Work Order submit, show these checkpoints in this exact order:
+
+1. **Execution checkpoint:** Open Work Order and confirm submitted state with planned quantity visible
+2. **Material movement checkpoint:** Open related stock movement entries from Work Order (material transfer/manufacture entries) and show quantity posted
+3. **Output checkpoint:** Confirm produced quantity is updated on Work Order
+4. **Stock-impact checkpoint:** Open `Stock > Stock Ledger` (or `Stock Balance`) for the finished item and show quantity movement tied to the Work Order reference
+
+- **Owner-language callout:** "This proves production is not just a screen status; stock has actually moved and output is recorded."
+- **Fallback trigger:** Submit succeeds but execution checkpoints fail due to missing transfer/manufacture entries after one correction retry
+- **Backup handoff:** Switch to pre-created backup Work Order `WO-BKP-SM-LL-YYYYMMDD-01`, open its linked stock movement and stock report impact, then continue the demo chain
 
 ## Continuity guardrail
 
