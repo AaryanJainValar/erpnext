@@ -212,17 +212,15 @@ def get_payment_entry(dt, dn, party_amount=None, bank_account=None, ...):
 |---|-------|---------|---------------|
 | A1 | A short live owner session target should stay near ~20-30 minutes to preserve clarity and confidence. [ASSUMED] | Summary / planning guidance | Low-medium; affects pacing but not technical feasibility. |
 
-## Open Questions
+## Open Questions (RESOLVED)
 
-1. **Fallback trigger thresholds**
-   - What we know: fallback docs are mandatory if live step fails.
-   - What's unclear: exact timeout/error criteria per step.
-   - Recommendation: define per-step trigger in PLAN.md (e.g., fail after one validation retry).
+1. **Fallback trigger thresholds**  
+   - **RESOLVED:** At each live step, allow one corrective retry for recoverable validation errors. If unresolved after that retry, switch immediately to the pre-created backup document for that step and continue the chain.  
+   - **Execution rule:** Do not spend more than one fallback attempt per step during live demo.
 
-2. **Naming convention final format**
-   - What we know: strict prefix required.
-   - What's unclear: exact prefix token pattern (date, phase code, owner initials).
-   - Recommendation: lock one concise format in plan and apply to all chain doctypes.
+2. **Naming convention final format**  
+   - **RESOLVED:** Use deterministic prefix `SM-DEMO-02-{STEP}-{NN}` across chain docs where `{STEP}` is one of `QT`, `SO`, `WO`, `DN`, `SI`, `PE` and `{NN}` is two-digit sequence.  
+   - **Execution rule:** Apply the same prefix family across all linked documents for owner-visible traceability.
 
 ## Environment Availability
 
