@@ -1,0 +1,33 @@
+# MGMT-02 / MGMT-03 — Scenario evidence template (rehearsal log)
+
+TEMPLATE — fill with real document names/IDs from the demo site during prep or verification.
+
+## CRM (MGMT-02) — Lead → Opportunity
+
+| Field | Expected / placeholder | Captured value |
+|-------|------------------------|----------------|
+| Traceability token in title | `SM-LL-YYYYMMDD-01` | |
+| Lead name / ID | `LEAD-DEMO-SM-LL-*` or site ID | |
+| Opportunity name / ID | `OPP-DEMO-SM-LL-*` or site ID | |
+| Optional Quotation link | Ref to live/backup QT for `Sonal Demo Customer` | |
+| Optional Customer | `Sonal Demo Customer` | |
+
+**Backup / fallback:** If Lead/Opportunity cannot be shown live, note the reason and point to seeded or submitted demo records only (no production data).
+
+## Quality (MGMT-03) — IQC for SPR-BEARING-6204
+
+| Field | Expected / placeholder | Captured value |
+|-------|------------------------|----------------|
+| Item | `SPR-BEARING-6204` | |
+| Inspection type | Incoming / IQC (site label) | |
+| Quality Inspection name / ID | `QI-BKP-SM-LL-YYYYMMDD-01` or actual doc name | |
+| Linked purchase context | PO `PO-BKP-SM-LL-YYYYMMDD-01` or live PO line | |
+
+**Backup / fallback:** If live IQC missing, use pre-submitted backup token documented in `docs/Sonal_Motors_ERP_Demo_Ready_Setup.md` (Quality subsection) and record the real **Quality Inspection** ID here.
+
+## Verification commands (optional)
+
+```text
+# After filling, confirm tokens appear in setup doc (already committed):
+# type: Select-String in PowerShell or grep on Unix
+```

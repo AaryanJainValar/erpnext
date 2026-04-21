@@ -147,6 +147,14 @@ Show these six references in order and confirm they share the same `SM-LL-YYYYMM
 
 Final owner close: "From inquiry commitment to cash collection, every document is linked, visible, and auditable in one chain."
 
+## Management Q&A addendum — CRM & Quality (Tier B)
+
+**When to use:** After the primary FLOW chain (or in a dedicated management segment). **Do not** insert long CRM/Quality detours mid-step—keep the live flow rhythm.
+
+- **Setup doc:** Full presenter storyboards and anchors live in `docs/Sonal_Motors_ERP_Demo_Ready_Setup.md` → **Management Coverage Pack** → [CRM](Sonal_Motors_ERP_Demo_Ready_Setup.md#mgmt-tier-b-crm) / [Quality](Sonal_Motors_ERP_Demo_Ready_Setup.md#mgmt-tier-b-quality).
+- **CRM (MGMT-02):** One path only—**Lead → Opportunity**—with optional link to the existing **Quotation** / `Sonal Demo Customer` context. Keep **`SM-LL-YYYYMMDD-01`** in Lead/Opportunity titles for traceability with selling docs.
+- **Quality (MGMT-03):** One **IQC** scenario on **`SPR-BEARING-6204`**. If live IQC is unavailable during prep, use the backup handoff described in the setup doc (record the real document name/ID in `05-management-scenario-evidence.log`).
+
 ## Continuity guardrail
 
 - Maximum retries per step: **1**

@@ -36,9 +36,9 @@ Requirements for initial owner/demo release.
 
 ### Management Coverage (Broader Demo Track)
 
-- [ ] **MGMT-01**: Tier A modules are mapped in demo documentation (Stock, Manufacturing, Buying, Selling, Accounts)
-- [ ] **MGMT-02**: CRM module demo points are documented for lead/opportunity story
-- [ ] **MGMT-03**: Quality module demo points are documented for inspection story
+- [x] **MGMT-01**: Tier A modules are mapped in demo documentation (Stock, Manufacturing, Buying, Selling, Accounts)
+- [x] **MGMT-02**: CRM module demo points are documented for lead/opportunity story
+- [x] **MGMT-03**: Quality module demo points are documented for inspection story
 
 ### User Management and Permissions
 
@@ -83,9 +83,9 @@ Deferred to future release.
 | BUY-01 | Phase 4 | Done |
 | ACC-01 | Phase 4 | Done |
 | ACC-02 | Phase 4 | Done |
-| MGMT-01 | Phase 5 | Pending |
-| MGMT-02 | Phase 5 | Pending |
-| MGMT-03 | Phase 5 | Pending |
+| MGMT-01 | Phase 5 | Done |
+| MGMT-02 | Phase 5 | Done |
+| MGMT-03 | Phase 5 | Done |
 | USER-01 | Phase 6 | Pending |
 | USER-02 | Phase 6 | Pending |
 | USER-03 | Phase 6 | Pending |
@@ -97,4 +97,4 @@ Deferred to future release.
 
 ---
 *Requirements defined: 2026-04-21*
-*Last updated: 2026-04-21 after Phase 4 (BUY-01, ACC-01, ACC-02) marked Done*
+*Last updated: 2026-04-21 after Phase 5 (MGMT-01, MGMT-02, MGMT-03) marked Done*

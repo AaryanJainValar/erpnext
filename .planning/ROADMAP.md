@@ -68,6 +68,10 @@ Success criteria:
 2. CRM usage scenario is demo-documented.
 3. Quality inspection scenario is demo-documented.
 
+Plans:
+- [x] 05-01-PLAN.md - Build Tier A management coverage pack and checklist in canonical setup doc
+- [x] 05-02-PLAN.md - Add deterministic CRM + Quality Tier B scenarios with evidence template
+
 ### Phase 6: User Management and Permissions
 Goal: Ensure controlled role-based access and user governance are demo-ready.
 Requirements: USER-01, USER-02, USER-03
