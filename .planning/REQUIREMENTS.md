@@ -42,10 +42,8 @@ Requirements for initial owner/demo release.
 
 ### User Management and Permissions
 
-- [x] **USER-01
-**: Admin can create demo users for Sales, Stores, Manufacturing, and Accounts roles
-- [x] **USER-02
-**: Role-based permissions are configured so each demo user sees only relevant workflows
+- [x] **USER-01**: Admin can create demo users for Sales, Stores, Manufacturing, and Accounts roles
+- [x] **USER-02**: Role-based permissions are configured so each demo user sees only relevant workflows
 - [x] **USER-03**: Owner/admin user can review user activity trail and access boundaries for audit confidence
 
 ## v2 Requirements
@@ -88,9 +86,9 @@ Deferred to future release.
 | MGMT-01 | Phase 5 | Done |
 | MGMT-02 | Phase 5 | Done |
 | MGMT-03 | Phase 5 | Done |
-| USER-01 | Phase 6 | Pending |
-| USER-02 | Phase 6 | Pending |
-| USER-03 | Phase 6 | Complete |
+| USER-01 | Phase 6 | Done |
+| USER-02 | Phase 6 | Done |
+| USER-03 | Phase 6 | Done |
 
 **Coverage:**
 - v1 requirements: 21 total
@@ -99,4 +97,4 @@ Deferred to future release.
 
 ---
 *Requirements defined: 2026-04-21*
-*Last updated: 2026-04-21 after Phase 5 (MGMT-01, MGMT-02, MGMT-03) marked Done*
+*Last updated: 2026-04-22 after Phase 6 human UAT approval (USER-01, USER-02, USER-03)*

@@ -2,8 +2,8 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: unknown
-last_updated: "2026-04-22T12:00:00.000Z"
+status: Milestone complete
+last_updated: "2026-04-22T12:30:00.000Z"
 progress:
   total_phases: 6
   completed_phases: 6
@@ -39,10 +39,11 @@ See: `.planning/PROJECT.md`
 - Phase 5 completed: Management Coverage Pack (Tier A/B demo docs + verification notes) — 2026-04-21
 - Phase 6 discuss-phase completed: User Management and Permissions — `06-CONTEXT.md` — 2026-04-22
 - Phase 6 executed: `06-01-PLAN.md` + `06-02-PLAN.md` (USER-01..USER-03) — 2026-04-22
+- Phase 6 human UAT approved — 2026-04-22
 
 ## Next Action
 
-Milestone v1.0 roadmap plans are complete on disk. Run verifier/UAT or milestone wrap-up (`/gsd-complete-milestone`) when ready.
+Phase 6 human UAT approved (2026-04-22). Milestone v1.0 phases are complete. Run **`/gsd-complete-milestone`** when you want to archive the milestone and prep the next version.
 
 **Last completed:** Phase 06 — add-user-management-and-role-based-permissions — plan `06-02` (USER-03 governance walkthrough docs) — 2026-04-22
 

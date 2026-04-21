@@ -14,6 +14,7 @@ Show Sonal Motors owner that end-to-end operations can be tracked and managed in
 
 - Sonal product-family-aligned item groups, flagship BOM, and stock-report proof narrative (**Phase 3: Manufacturing and Stock Readiness** — `MFG-01`, `MFG-02`, `MFG-03`)
 - Buying + accounts + GST demo narrative and evidence artifacts (**Phase 4: Buying and Accounts Readiness** — `BUY-01`, `ACC-01`, `ACC-02`)
+- Demo user roster, role/permission matrix, smoke checklist, and owner governance walkthrough in canonical docs (**Phase 6: User Management and Permissions** — `USER-01`, `USER-02`, `USER-03`; human UAT approved 2026-04-22)
 
 ### Active
 
@@ -69,4 +70,4 @@ After each milestone:
 4. Update Context with current state
 
 ---
-*Last updated: 2026-04-21 after Phase 4 (buying and accounts readiness) execution*
+*Last updated: 2026-04-22 after Phase 6 (user management and permissions) execution and human UAT approval*
