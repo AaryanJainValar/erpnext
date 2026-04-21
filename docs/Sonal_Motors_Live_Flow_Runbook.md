@@ -155,6 +155,13 @@ Final owner close: "From inquiry commitment to cash collection, every document i
 - **CRM (MGMT-02):** One path only—**Lead → Opportunity**—with optional link to the existing **Quotation** / `Sonal Demo Customer` context. Keep **`SM-LL-YYYYMMDD-01`** in Lead/Opportunity titles for traceability with selling docs.
 - **Quality (MGMT-03):** One **IQC** scenario on **`SPR-BEARING-6204`**. If live IQC is unavailable during prep, use the backup handoff described in the setup doc (record the real document name/ID in `05-management-scenario-evidence.log`).
 
+## Governance walkthrough cue (USER-03) — activity proof without duplicating setup
+
+**Canonical script:** The full **three-step owner governance walkthrough** (User list → role boundary proof → Activity/Versions on a submitted document) lives only in `docs/Sonal_Motors_ERP_Demo_Ready_Setup.md` under **User management and permissions (Phase 06)**—keep this runbook as a **pointer**, not a second copy of those steps.
+
+- **Which submitted record for activity proof:** Prefer the **submitted Sales Order** from **FLOW-02** (same `SM-LL-YYYYMMDD-01` family). If that document is unavailable at showtime, use submitted backup **`SO-BKP-SM-LL-YYYYMMDD-01`** or a **submitted Stock Entry** already used for FLOW-03 / stock-impact proof (or another pre-seeded backup on site)—see setup doc continuity rules.
+- **User management:** Governance steps use **Owner/Admin** (`sonal.demo.owner@example.com`) for roster and document trail; functional persona login is only for the **denied privileged access** demo—details remain in the setup doc.
+
 ## Continuity guardrail
 
 - Maximum retries per step: **1**

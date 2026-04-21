@@ -196,7 +196,7 @@ No live setup is performed in the owner walkthrough for Item Groups, Items, or f
 
 Use this section as the canonical setup script for deterministic demo personas and presentation-safe role boundaries.
 
-### Demo user roster (D-01, D-02)
+### <a id="demo-user-roster-d-01-d-02"></a> Demo user roster (D-01, D-02)
 
 | Persona | Full name | Login email | Primary role lane |
 |--------|-----------|-------------|-------------------|
@@ -282,6 +282,26 @@ This is the **three-step governance walkthrough** for USER-03: prove roster clar
 - **Continuity-safe fallback:** If the live Sales Order is unavailable, open submitted backup **`SO-BKP-SM-LL-YYYYMMDD-01`** (or another submitted Sales Order/Stock Entry backup already on site from prep). Do **not** block the walkthrough—pick any submitted document from the same demo story that still shows Activity/Versions.
 - **Owner line:** "Here is the trail on a real document—not a slide—so we can answer who did what, when."
 
+### Optional Access Log (D-09) — non-blocking narrative support
+
+- **If available:** When **Access Log** is enabled on your site (Awesome Bar search **Access Log**, or the entry under **Settings** / **Users and Permissions** depending on version), you may show **one** example row (export/print/private file event) as **optional** reinforcement after Step 3.
+- **Non-blocking:** If Access Log is missing, disabled, or empty, **do not** treat that as a failed rehearsal—USER-03 is already satisfied by the three-step walkthrough above (User list, boundary proof, Activity/Versions on a submitted document).
+- **Framing:** Present optional log visibility as **operational awareness**, not statutory compliance or full audit substitution for v1.
+
+### Presenter bullets and what to click (D-10)
+
+- **What to click (USER-03):** `User` list → (optional) open one user to show roles → **functional login** → attempt denied path (`Settings` / `Company` or `Users`) → **Owner/Admin** login → open **submitted Sales Order** or **Stock Entry** → **Activity**, **Versions**, **Comments** (if used).
+- **Presenter bullets:** (1) "Here is who can sign in." (2) "A lane login cannot own the company or users." (3) "Here is the timestamped trail on a real order or stock movement we already used in the demo."
+- **Deep-dive guard:** Do **not** open **Role Permissions Manager** live unless the owner asks—keep the story moving; matrix tables earlier in this section are the reference.
+
+### Owner/Admin governance review readiness (acceptance checklist)
+
+- [ ] **Roster:** Five demo users are **Enabled** and match the [Demo user roster](#demo-user-roster-d-01-d-02) table.
+- [ ] **Boundary smoke:** One functional persona is blocked from **Company** / **User** administration; Owner/Admin can open those areas (see Step 2).
+- [ ] **Activity proof:** A **submitted** Sales Order (FLOW-02 chain) or **Stock Entry** (FLOW-03 proof) is chosen; backup **`SO-BKP-SM-LL-YYYYMMDD-01`** or an on-site Stock Entry backup is named if live doc is unavailable.
+- [ ] **Timing:** Full USER-03 walkthrough rehearses **under five minutes**.
+- [ ] **Optional:** Access Log peek only if enabled—**never** a hard gate for a successful owner session.
+
 ## Required backup documents for deterministic continuity (FLOW-01 to FLOW-03)
 
 Create and verify these backup artifacts before the owner session:
@@ -345,6 +365,7 @@ Use this line in your demo:
 3. Backup documents for FLOW-01..FLOW-03 are submitted and accessible
 4. Runbook owner callouts are ready (`docs/Sonal_Motors_Live_Flow_Runbook.md`)
 5. Presenter follows one-retry maximum rule, then uses backup handoff
+6. Owner/Admin USER-03 governance walkthrough rehearsed (roster, boundary denial, Activity/Versions on a submitted Sales Order or Stock Entry—see Phase 06 section); optional Access Log is not required
 
 If you want production-like master data, follow:
 
