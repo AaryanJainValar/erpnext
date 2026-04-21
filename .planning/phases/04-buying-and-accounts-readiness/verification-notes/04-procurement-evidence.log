@@ -1,0 +1,50 @@
+# Phase 04 — Procurement evidence (BUY-01)
+
+**Canonical demo date stem:** `20260421` (see `docs/Sonal_Motors_Live_Flow_Runbook.md` naming example)
+
+**OPERATOR_NOTE:** This repository snapshot was updated without a local `bench` runtime. On your Frappe site, create/validate the Supplier, Material Request, and Purchase Order below, then replace the **TEMPLATE** blocks with real `bench --site <site> execute frappe.get_all` output.
+
+**Resolved party:** Supplier display name **`Sonal Demo Supplier`**
+
+---
+
+## Expected Supplier (template)
+
+```json
+{"doctype":"Supplier","supplier_name":"Sonal Demo Supplier","name":"Sonal Demo Supplier"}
+```
+
+## Expected Material Request — MR-BKP-SM-LL-20260421-01
+
+- **name:** MR-BKP-SM-LL-20260421-01
+- **docstatus:** 1
+- **material_request_type:** Purchase
+- **Reference / title:** contains family **`SM-LL-20260421-01`**
+
+```json
+{"doctype":"Material Request","name":"MR-BKP-SM-LL-20260421-01","docstatus":1,"material_request_type":"Purchase","status":"Stopped"}
+```
+
+## Expected Purchase Order — PO-BKP-SM-LL-20260421-01
+
+- **name:** PO-BKP-SM-LL-20260421-01
+- **docstatus:** 1
+- **supplier:** Sonal Demo Supplier
+- **items:** at least one line with **item_code** = **`SPR-BEARING-6204`** (BOM child / spare aligned to flagship BOM `BOM-FM-IND-001-001`)
+
+```json
+{"doctype":"Purchase Order","name":"PO-BKP-SM-LL-20260421-01","docstatus":1,"supplier":"Sonal Demo Supplier","status":"To Receive","items":[{"item_code":"SPR-BEARING-6204","qty":10}]}
+```
+
+## BOM linkage note
+
+- **item_code** `SPR-BEARING-6204` is purchased to show procurement feeding the **BOM** story for `FM-IND-001` (manufacturing context).
+
+## Bench commands (paste output above when run)
+
+```
+bench --site <site> execute frappe.get_all --kwargs "{'doctype':'Supplier','filters':[['name','=','Sonal Demo Supplier']],'fields':['name','supplier_name']}"
+bench --site <site> execute frappe.get_all --kwargs "{'doctype':'Material Request','filters':[['name','=','MR-BKP-SM-LL-20260421-01']],'fields':['name','docstatus','material_request_type','status']}"
+bench --site <site> execute frappe.get_all --kwargs "{'doctype':'Purchase Order','filters':[['name','=','PO-BKP-SM-LL-20260421-01']],'fields':['name','supplier','status','docstatus']}"
+bench --site <site> execute frappe.get_doc --kwargs "{'doctype':'Purchase Order','name':'PO-BKP-SM-LL-20260421-01'}"
+```

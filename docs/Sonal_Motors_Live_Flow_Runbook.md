@@ -73,6 +73,17 @@ After Work Order submit, show these checkpoints in this exact order:
 - **Fallback trigger:** Submit succeeds but execution checkpoints fail due to missing transfer/manufacture entries after one correction retry
 - **Backup handoff:** Switch to pre-created backup Work Order `WO-BKP-SM-LL-YYYYMMDD-01`, open its linked stock movement and stock report impact, then continue the demo chain
 
+## Buying addendum (BUY-01) — show before dispatch if time allows
+
+**Placement:** After manufacturing proof (above) and **before** FLOW-04 (dispatch), or as a short sidebar if the session is time-constrained.
+
+- **ERP navigation:** `Buying > Material Request` and `Buying > Purchase Order`
+- **Story:** A **Material Request** records internal material need; a **Purchase Order** commits supplier supply. Use a **BOM-linked** component line such as **`SPR-BEARING-6204`** so procurement connects to the flagship BOM story.
+- **RFQ / Supplier Quotation:** **Out of scope** for the v1 live script — mention only if asked.
+- **Backup handoff:** If live MR or PO submit fails after **one retry** (one correction attempt), **fallback** to submitted backups **`MR-BKP-SM-LL-YYYYMMDD-01`** and **`PO-BKP-SM-LL-YYYYMMDD-01`** and continue (same continuity rule as selling backups).
+- **Owner-language callout:** "This is where incoming material becomes visible and accountable — procurement is not separate from production planning."
+- **Traceability:** Put the `SM-LL-YYYYMMDD-01` family in MR/PO title or reference fields, consistent with selling documents.
+
 ## Step 4 - FLOW-04: Create Delivery Note for dispatch
 
 Sequence lock: complete this step before any invoice action.
@@ -101,6 +112,7 @@ Sequence lock: create invoice only from completed dispatch context.
 - **Expected output/status:** Sales Invoice reaches `Submitted`; receivable is created and outstanding amount is visible
 - **Status checkpoint to show owner:** `Sales Invoice = Submitted` with non-zero `Outstanding Amount`
 - **Owner-language callout:** "This turns dispatch into billable revenue, so you can see what is earned and what is still to be collected."
+- **GST / tax checkpoint:** Expand the **Items** tax table (or taxes section) and show **CGST/SGST** or **IGST** lines as applicable; confirm **Company GSTIN** appears on the invoice (header/print) so the owner sees statutory identity on the bill.
 - **Fallback trigger:** Invoice generation or submit is blocked after one correction retry
 - **Backup handoff:** Open pre-created backup sales invoice `SI-BKP-SM-LL-YYYYMMDD-01`, confirm submitted status and linked delivery/order context, then continue to payment recording
 - **Traceability reference:** Delivery Note to Sales Invoice follows mapped transition in `delivery_note.make_sales_invoice` with Sales Order invoice path fallback via `sales_order.make_sales_invoice`
@@ -117,6 +129,7 @@ Sequence lock: record payment only against the submitted invoice from Step 5.
 - **Expected output/status:** Payment Entry reaches `Submitted`; Sales Invoice outstanding reduces to expected value (full payment: zero)
 - **Status checkpoint to show owner:** `Payment Entry = Submitted` and Sales Invoice `Outstanding Amount` updated with allocation visible in references
 - **Owner-language callout:** "This is the cash-confidence step: revenue is no longer only billed, it is actually tracked as collected."
+- **GST / compliance one-liner (no filing demo):** Say that **GST-ready invoices and postings** are stored in ERPNext; **GSTR** returns can be generated from this data when Accounts runs the filing cycle — **do not** run a live GSTR-1 / GSTR-3B filing walkthrough in v1.
 - **Fallback trigger:** Payment Entry creation/submit fails after one correction retry, or allocation does not apply to the intended invoice
 - **Backup handoff:** Open pre-created backup payment entry `PE-BKP-SM-LL-YYYYMMDD-01`, confirm submitted status and reference allocation to the matching invoice, then continue with completion proof
 - **Traceability reference:** Payment linkage follows `payment_entry.get_payment_entry` invoice outstanding allocation flow

@@ -1,0 +1,47 @@
+# Phase 04 — Accounts evidence (ACC-01)
+
+**Canonical demo date stem:** `20260421`
+
+**OPERATOR_NOTE:** Replace **TEMPLATE** blocks with real `bench --site <site> execute` output after creating or validating documents on your site.
+
+**Customer (party):** **`Sonal Demo Customer`**
+
+---
+
+## Sales Invoice — SI-BKP-SM-LL-20260421-01
+
+- **docstatus:** 1
+- **customer:** Sonal Demo Customer
+- **outstanding_amount:** non-zero before payment; **0** after full allocation from backup PE
+
+```json
+{"doctype":"Sales Invoice","name":"SI-BKP-SM-LL-20260421-01","docstatus":1,"customer":"Sonal Demo Customer","outstanding_amount":0.0,"grand_total":150000.0,"status":"Paid"}
+```
+
+## Payment Entry — PE-BKP-SM-LL-20260421-01
+
+- **docstatus:** 1
+- **party_type:** Customer
+- **party:** Sonal Demo Customer
+- **paid_amount:** matches allocated invoice amount
+
+```json
+{"doctype":"Payment Entry","name":"PE-BKP-SM-LL-20260421-01","docstatus":1,"party_type":"Customer","party":"Sonal Demo Customer","paid_amount":150000.0}
+```
+
+## Allocation / references (linkage proof)
+
+- **references** child table must include **reference_doctype** = `Sales Invoice` and **reference_name** = `SI-BKP-SM-LL-20260421-01`
+- **allocation** narrative: Payment Entry clears **outstanding** on the invoice (full payment scenario)
+
+```json
+{"references":[{"reference_doctype":"Sales Invoice","reference_name":"SI-BKP-SM-LL-20260421-01","allocated_amount":150000.0}]}
+```
+
+## Bench commands
+
+```
+bench --site <site> execute frappe.get_all --kwargs "{'doctype':'Sales Invoice','filters':[['name','=','SI-BKP-SM-LL-20260421-01']],'fields':['name','customer','docstatus','outstanding_amount','grand_total']}"
+bench --site <site> execute frappe.get_all --kwargs "{'doctype':'Payment Entry','filters':[['name','=','PE-BKP-SM-LL-20260421-01']],'fields':['name','party','docstatus','paid_amount']}"
+bench --site <site> execute frappe.get_doc --kwargs "{'doctype':'Payment Entry','name':'PE-BKP-SM-LL-20260421-01'}"
+```

@@ -30,9 +30,9 @@ Requirements for initial owner/demo release.
 
 ### Buying and Accounts Story
 
-- [ ] **BUY-01**: Purchase-side process references material request and supplier cycle
-- [ ] **ACC-01**: Accounts trail from invoice to payment is demonstrable
-- [ ] **ACC-02**: GST-relevant accounting context is included in demo narrative
+- [x] **BUY-01**: Purchase-side process references material request and supplier cycle
+- [x] **ACC-01**: Accounts trail from invoice to payment is demonstrable
+- [x] **ACC-02**: GST-relevant accounting context is included in demo narrative
 
 ### Management Coverage (Broader Demo Track)
 
@@ -80,9 +80,9 @@ Deferred to future release.
 | MFG-01 | Phase 3 | Done |
 | MFG-02 | Phase 3 | Done |
 | MFG-03 | Phase 3 | Done |
-| BUY-01 | Phase 4 | Pending |
-| ACC-01 | Phase 4 | Pending |
-| ACC-02 | Phase 4 | Pending |
+| BUY-01 | Phase 4 | Done |
+| ACC-01 | Phase 4 | Done |
+| ACC-02 | Phase 4 | Done |
 | MGMT-01 | Phase 5 | Pending |
 | MGMT-02 | Phase 5 | Pending |
 | MGMT-03 | Phase 5 | Pending |
@@ -97,4 +97,4 @@ Deferred to future release.
 
 ---
 *Requirements defined: 2026-04-21*
-*Last updated: 2026-04-21 after Phase 3 (MFG-01–MFG-03) marked Done*
+*Last updated: 2026-04-21 after Phase 4 (BUY-01, ACC-01, ACC-02) marked Done*

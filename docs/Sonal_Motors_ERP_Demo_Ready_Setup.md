@@ -73,6 +73,19 @@ Prepare one flagship BOM-driven motor scenario:
 
 No live setup is performed in the owner walkthrough for Item Groups, Items, or flagship BOM.
 
+## Buying readiness (Tier A — procurement) — BUY-01
+
+- **Demo path:** **Material Request** → **Purchase Order** (standard ERPNext Buying). **RFQ** and **Supplier Quotation** are **out of scope** for the v1 live owner script; mention only if the audience asks.
+- **Pre-seed before session:** Supplier **`Sonal Demo Supplier`**; submitted backup documents **`MR-BKP-SM-LL-YYYYMMDD-01`** (Material Request) and **`PO-BKP-SM-LL-YYYYMMDD-01`** (Purchase Order) with at least one line for **`SPR-BEARING-6204`** so procurement visibly supports the **BOM** story for `FM-IND-001`.
+- **Evidence / operator log:** `.planning/phases/04-buying-and-accounts-readiness/verification-notes/04-procurement-evidence.log`
+
+## Accounts and GST readiness (Tier A) — ACC-01, ACC-02
+
+- **Cash chain:** Show **Sales Invoice** → **Payment Entry** with backup docs **`SI-BKP-SM-LL-YYYYMMDD-01`** and **`PE-BKP-SM-LL-YYYYMMDD-01`** when live steps fail (see runbook FLOW-05/FLOW-06).
+- **Supporting view:** Open **Accounts Receivable** or **Party Ledger** for **`Sonal Demo Customer`** to prove billed vs collected in owner language.
+- **GST on invoice:** Point to tax rows (CGST/SGST or IGST) and **Company GSTIN** on the invoice — **no live GSTR-1 / GSTR-3B filing demo** in v1; compliance one-liner: GST-ready postings in ERP are the base; statutory returns are generated from this data when your team runs the filing cycle.
+- **Evidence:** `.planning/phases/04-buying-and-accounts-readiness/verification-notes/04-accounts-payment-proof.md`
+
 ## Required backup documents for deterministic continuity (FLOW-01 to FLOW-03)
 
 Create and verify these backup artifacts before the owner session:
@@ -80,6 +93,14 @@ Create and verify these backup artifacts before the owner session:
 - `QT-BKP-SM-LL-YYYYMMDD-01` - submitted Quotation for flagship item/customer
 - `SO-BKP-SM-LL-YYYYMMDD-01` - submitted Sales Order linked to matching context
 - `WO-BKP-SM-LL-YYYYMMDD-01` - submitted Work Order with valid BOM and warehouse setup
+
+**Buying and billing backups (extend the same family):**
+
+- `MR-BKP-SM-LL-YYYYMMDD-01` - submitted Material Request (Buying)
+- `PO-BKP-SM-LL-YYYYMMDD-01` - submitted Purchase Order to `Sonal Demo Supplier` including `SPR-BEARING-6204`
+- `DN-BKP-SM-LL-YYYYMMDD-01` - submitted Delivery Note (runbook FLOW-04)
+- `SI-BKP-SM-LL-YYYYMMDD-01` - submitted Sales Invoice (runbook FLOW-05)
+- `PE-BKP-SM-LL-YYYYMMDD-01` - submitted Payment Entry allocated to invoice (runbook FLOW-06)
 
 Use the same naming family `SM-LL-YYYYMMDD-01` in live and backup records for traceability.
 
