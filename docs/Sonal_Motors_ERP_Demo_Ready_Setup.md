@@ -192,6 +192,33 @@ No live setup is performed in the owner walkthrough for Item Groups, Items, or f
 - **GST on invoice:** Point to tax rows (CGST/SGST or IGST) and **Company GSTIN** on the invoice — **no live GSTR-1 / GSTR-3B filing demo** in v1; compliance one-liner: GST-ready postings in ERP are the base; statutory returns are generated from this data when your team runs the filing cycle.
 - **Evidence:** `.planning/phases/04-buying-and-accounts-readiness/verification-notes/04-accounts-payment-proof.md`
 
+## User management and permissions (Phase 06)
+
+Use this section as the canonical setup script for deterministic demo personas and presentation-safe role boundaries.
+
+### Demo user roster (D-01, D-02)
+
+| Persona | Full name | Login email | Primary role lane |
+|--------|-----------|-------------|-------------------|
+| Sales | Sonal Demo Sales User | `sonal.demo.sales@example.com` | Selling (quotation, sales order, customer follow-through) |
+| Stores | Sonal Demo Stores User | `sonal.demo.stores@example.com` | Stock operations (stock entry, stock ledger checks) |
+| Manufacturing | Sonal Demo Manufacturing User | `sonal.demo.manufacturing@example.com` | Work order and production execution |
+| Accounts | Sonal Demo Accounts User | `sonal.demo.accounts@example.com` | Invoicing, payment entry, receivables checks |
+| Owner/Admin | Sonal Demo Owner Admin | `sonal.demo.owner@example.com` | Oversight, user/role governance, final audit checks |
+
+### Credential policy and immediate-login setup (D-03, D-04)
+
+- Use one **shared strong demo password** for the four functional personas (Sales, Stores, Manufacturing, Accounts) in internal rehearsal only.
+- Keep a **separate owner/admin credential** for `sonal.demo.owner@example.com` and never publish that admin secret in public presenter notes.
+- Enable each user account before rehearsal and confirm "Welcome Email" / verification flows are not required for first login.
+- Keep all five users in enabled state during the demo window to avoid login friction between handoffs.
+
+### Internal demo-prep credential handling (restricted section)
+
+- Functional persona credential bundle: one shared credential for Sales/Stores/Manufacturing/Accounts.
+- Admin credential handling: store owner/admin secret separately in presenter-private notes or password manager entry.
+- If setup notes are shared externally, rotate both functional and admin credentials before the next session.
+
 ## Required backup documents for deterministic continuity (FLOW-01 to FLOW-03)
 
 Create and verify these backup artifacts before the owner session:
