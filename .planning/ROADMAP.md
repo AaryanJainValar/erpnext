@@ -14,7 +14,7 @@ Prepare an owner-ready, business-friendly Sonal Motors ERP demo that proves oper
 | 2 | Fast Live Owner Flow | Demonstrate one complete business transaction chain live | FLOW-01, FLOW-02, FLOW-03, FLOW-04, FLOW-05, FLOW-06 | 4 |
 | 3 | Manufacturing and Stock Readiness | Prepare Sonal product-family data and BOM demonstration story | MFG-01, MFG-02, MFG-03 | 3 |
 | 4 | Buying and Accounts Readiness | Connect purchase and accounting confidence points in demo script | BUY-01, ACC-01, ACC-02 | 3 |
-| 5 | Management Coverage Pack | 2/2 | Complete    | 2026-04-21 |
+| 5 | Management Coverage Pack | Support wider management Q&A after the live flow | MGMT-01, MGMT-02, MGMT-03 | 3 |
 | 6 | User Management and Permissions | Prepare role-based user access and audit confidence for owner demo | USER-01, USER-02, USER-03 | 3 |
 
 ## Phase Details
