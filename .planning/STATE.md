@@ -3,7 +3,7 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: Ready to plan
-last_updated: "2026-04-21T18:39:40.537Z"
+last_updated: "2026-04-22T12:00:00.000Z"
 progress:
   total_phases: 6
   completed_phases: 5
@@ -37,10 +37,11 @@ See: `.planning/PROJECT.md`
 - Phase 4 context gathered: Buying and Accounts Readiness (discuss-phase defaults)
 - Phase 4 executed: buying/accounts plans completed (docs + evidence logs; bench paste pending on live site)
 - Phase 5 completed: Management Coverage Pack (Tier A/B demo docs + verification notes) — 2026-04-21
+- Phase 6 discuss-phase completed: User Management and Permissions — `06-CONTEXT.md` — 2026-04-22
 
 ## Next Action
 
-Run `/gsd-discuss-phase 6` or `/gsd-plan-phase 6` for **User Management and Permissions**, or continue with Phase 6 if context already exists.
+Phase 6 **context gathered** (`06-CONTEXT.md`). Run **`/gsd-plan-phase 6`** to align `01-PLAN.md` with locked decisions, then execute.
 
 **Last completed:** Phase 05 — management-coverage-pack (executed) — 2026-04-21
 
