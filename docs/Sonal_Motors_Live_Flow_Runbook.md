@@ -105,6 +105,35 @@ Sequence lock: create invoice only from completed dispatch context.
 - **Backup handoff:** Open pre-created backup sales invoice `SI-BKP-SM-LL-YYYYMMDD-01`, confirm submitted status and linked delivery/order context, then continue to payment recording
 - **Traceability reference:** Delivery Note to Sales Invoice follows mapped transition in `delivery_note.make_sales_invoice` with Sales Order invoice path fallback via `sales_order.make_sales_invoice`
 
+## Step 6 - FLOW-06: Record Payment Entry against invoice
+
+Sequence lock: record payment only against the submitted invoice from Step 5.
+
+- **ERP action path:** Open submitted Sales Invoice -> `Create > Payment` (Payment Entry)
+- **Live action:**
+  - Confirm party, mode of payment, and paid amount against invoice outstanding
+  - Keep reference family `SM-LL-YYYYMMDD-01`
+  - Save and Submit Payment Entry
+- **Expected output/status:** Payment Entry reaches `Submitted`; Sales Invoice outstanding reduces to expected value (full payment: zero)
+- **Status checkpoint to show owner:** `Payment Entry = Submitted` and Sales Invoice `Outstanding Amount` updated with allocation visible in references
+- **Owner-language callout:** "This is the cash-confidence step: revenue is no longer only billed, it is actually tracked as collected."
+- **Fallback trigger:** Payment Entry creation/submit fails after one correction retry, or allocation does not apply to the intended invoice
+- **Backup handoff:** Open pre-created backup payment entry `PE-BKP-SM-LL-YYYYMMDD-01`, confirm submitted status and reference allocation to the matching invoice, then continue with completion proof
+- **Traceability reference:** Payment linkage follows `payment_entry.get_payment_entry` invoice outstanding allocation flow
+
+## Chain completion proof (show this before closing demo)
+
+Show these six references in order and confirm they share the same `SM-LL-YYYYMMDD-01` prefix family:
+
+1. Quotation: `QT-*` reference for FLOW-01
+2. Sales Order: `SO-*` reference for FLOW-02 linked from Quotation
+3. Work Order: `WO-*` reference for FLOW-03 linked from Sales Order
+4. Delivery Note: `DN-*` reference for FLOW-04 linked from Sales Order
+5. Sales Invoice: `SI-*` reference for FLOW-05 linked from Delivery Note/Sales Order
+6. Payment Entry: `PE-*` reference for FLOW-06 allocated to Sales Invoice outstanding
+
+Final owner close: "From inquiry commitment to cash collection, every document is linked, visible, and auditable in one chain."
+
 ## Continuity guardrail
 
 - Maximum retries per step: **1**
