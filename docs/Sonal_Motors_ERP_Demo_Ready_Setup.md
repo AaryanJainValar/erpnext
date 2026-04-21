@@ -219,6 +219,43 @@ Use this section as the canonical setup script for deterministic demo personas a
 - Admin credential handling: store owner/admin secret separately in presenter-private notes or password manager entry.
 - If setup notes are shared externally, rotate both functional and admin credentials before the next session.
 
+### Role assignment and permission matrix (D-05, D-06, D-07)
+
+- Standard-role-first setup: assign built-in roles (or a Role Profile wrapper) and avoid custom permission code.
+- Verify each role label against your site's Role list before final save because ERPNext role names can vary by install.
+- Use Role Permissions Manager for deny-focused tightening on obvious wrong areas; keep lane access fast for demo flow.
+
+#### Persona role mapping baseline
+
+| Persona | Built-in role baseline | Optional Role Profile note |
+|--------|-------------------------|----------------------------|
+| Sales | Sales User (+selling reads as needed) | Role Profile can bundle common selling roles |
+| Stores | Stock User | Keep Stock User first; add User Permission only if quick test is too broad |
+| Manufacturing | Manufacturing User | Role Profile may bundle manufacturing-only roles |
+| Accounts | Accounts User | Role Profile may bundle receivable/payable + reporting reads |
+| Owner/Admin | System Manager / Administrator path | Keep governance account outside functional role bundle |
+
+#### Permission matrix (allowed lane vs denied lane)
+
+| Persona | Allowed lane checks | Denied lane checks |
+|--------|----------------------|--------------------|
+| Sales | Create/update Quotation and Sales Order, view own selling dashboards | denied access to user setup, Role Permissions Manager, and accounting settings |
+| Stores | Stock Entry, Stock Ledger, Stock Balance for assigned operations | cannot submit finance setup changes, denied from user management/settings |
+| Manufacturing | Work Order creation/execution and production stock movement views | denied access to company settings and user/role administration |
+| Accounts | Sales Invoice, Payment Entry, Accounts Receivable and Party Ledger | cannot edit role policy, denied from manufacturing control settings |
+
+#### Conditional tightening for Stores (Warehouse scope)
+
+- Run a quick Stock view test after assigning Stock User.
+- If Stores can see unrelated warehouse data, add a User Permission on Warehouse for `sonal.demo.stores@example.com`.
+- Re-run allowed and denied checks after Warehouse restriction to confirm lane flow still works.
+
+#### Presentation-safe denied zones checklist
+
+- Functional personas must be denied from Users, Roles, Role Profile administration.
+- Functional personas must be denied from core settings and company-level configuration.
+- Keep denied outcomes explicit ("Permission denied" / cannot open page) and capture that in smoke evidence.
+
 ## Required backup documents for deterministic continuity (FLOW-01 to FLOW-03)
 
 Create and verify these backup artifacts before the owner session:
