@@ -43,23 +43,35 @@ This setup keeps the demo owner-friendly and continuity-safe. It combines pre-se
 
 ## Required pre-seeded master data
 
-Use Sonal-focused item groups:
+All manufacturing masters below are **pre-seeded required before demo** and are **not created live**.
 
-- Sewing Machine Motors
-- Cloth Cutting Motors
-- Standard Electric Motors
-- Customized Motors
-- Fans
-- Accessories and Parts
-- Raw Materials
+### Item Group naming matrix (executed)
+
+- `Finished Motors`
+  - `Agriculture Motors`
+  - `Industrial Motors`
+  - `Domestic/Utility Motors`
+- `Accessories`
+- `Spare Parts`
+
+### Item naming matrix (executed)
+
+- Finished motor: `FM-IND-001`
+- Spare parts: `SPR-ROTOR-001`, `SPR-STATOR-001`, `SPR-SHAFT-001`, `SPR-BEARING-6204`
+- Accessories: `ACC-HOUSING-001`, `ACC-TERMINAL-001`
 
 Prepare one flagship BOM-driven motor scenario:
 
-- One finished motor item mapped to an active BOM
-- Raw material items available for manufacturing movement
-- WIP and FG warehouses ready and visible
+- `FM-IND-001` mapped to submitted default BOM `BOM-FM-IND-001-001`
+- Six understandable child components in BOM (all pre-seeded)
+- Required manufacturing defaults pre-seeded before demo:
+  - `Raw Material - _TC`
+  - `WIP Warehouse - _TC`
+  - `Finished Goods - _TC`
 - Demo customer and price list ready for sales steps
 - Item defaults aligned so Work Order creation does not stall
+
+No live setup is performed in the owner walkthrough for Item Groups, Items, or flagship BOM.
 
 ## Required backup documents for deterministic continuity (FLOW-01 to FLOW-03)
 
