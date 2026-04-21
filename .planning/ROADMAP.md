@@ -15,7 +15,7 @@ Prepare an owner-ready, business-friendly Sonal Motors ERP demo that proves oper
 | 3 | Manufacturing and Stock Readiness | Prepare Sonal product-family data and BOM demonstration story | MFG-01, MFG-02, MFG-03 | 3 |
 | 4 | Buying and Accounts Readiness | Connect purchase and accounting confidence points in demo script | BUY-01, ACC-01, ACC-02 | 3 |
 | 5 | Management Coverage Pack | Support wider management Q&A after the live flow | MGMT-01, MGMT-02, MGMT-03 | 3 |
-| 6 | User Management and Permissions | Prepare role-based user access and audit confidence for owner demo | USER-01, USER-02, USER-03 | 3 |
+| 6 | User Management and Permissions | 2/2 | Complete   | 2026-04-21 |
 
 ## Phase Details
 
@@ -91,8 +91,8 @@ Success criteria:
 **Goal:** Prepare role-based user management for owner-ready governance demo.
 **Requirements**: USER-01, USER-02, USER-03
 **Depends on:** Phase 5
-**Plans:** 2 plans
+**Plans:** 2/2 plans complete
 
 Plans:
-- [ ] 06-01-PLAN.md - Provision deterministic demo users, role boundaries, and role-wise smoke checklist
-- [ ] 06-02-PLAN.md - Build owner governance walkthrough, activity proof cues, and optional access-log narrative
+- [x] 06-01-PLAN.md - Provision deterministic demo users, role boundaries, and role-wise smoke checklist
+- [x] 06-02-PLAN.md - Build owner governance walkthrough, activity proof cues, and optional access-log narrative
