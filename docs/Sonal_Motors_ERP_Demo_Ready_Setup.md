@@ -90,6 +90,17 @@ Use the same naming family `SM-LL-YYYYMMDD-01` in live and backup records for tr
 - Create and execute Work Order live with stock-impact proof
 - If a step fails after one correction retry, immediately hand off to the matching backup doc and continue
 
+## Stock proof (MFG-03): Stock Ledger then Stock Balance
+
+After the manufacturing run for **FM-IND-001**, the owner demo must show **voucher**-level movement before summary position:
+
+1. **Stock Ledger** first — use **Item Code = FM-IND-001**, **Voucher Type = Stock Entry**, **Voucher No** matching the posted **Stock Entry** names from the execution run, warehouses **WIP Warehouse - _TC** / **Finished Goods - _TC** (on site **erpnext.localhost** use **Work In Progress - AS** / **Finished Goods - AS**), and the transaction **Posting Date** window. Capture **voucher_no**, **actual_qty**, and **qty_after_transaction** for the inward FG receipt and (for outbound causality) a BOM component line on the **Material Transfer for Manufacture** voucher tied to the same **work_order**.
+2. **Stock Balance** second — **Stock Balance** report with **Item Group = Finished Motors**, **Item Code = FM-IND-001**, **Warehouse = Finished Goods - _TC** (ERP: **Finished Goods - AS**), same date window. Read **opening_qty**, **in_qty**, **out_qty**, **bal_qty**, **bal_val**.
+
+**Sequencing rule:** **Stock Ledger** voucher evidence must be shown **before** the **Stock Balance** summary line for the same item and date window so cause precedes closing stock position.
+
+Reference checklist: `.planning/phases/03-manufacturing-and-stock-readiness/verification-notes/03-stock-impact-proof.md`
+
 ## 20+ minute pacing guide (owner-facing)
 
 Target: **20 to 25 minutes total**
