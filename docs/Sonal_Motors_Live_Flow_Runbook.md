@@ -1,4 +1,4 @@
-# Sonal Motors Live Flow Runbook (FLOW-01 to FLOW-03)
+# Sonal Motors Live Flow Runbook (FLOW-01 to FLOW-06)
 
 ## Demo intent
 
@@ -72,6 +72,38 @@ After Work Order submit, show these checkpoints in this exact order:
 - **Owner-language callout:** "This proves production is not just a screen status; stock has actually moved and output is recorded."
 - **Fallback trigger:** Submit succeeds but execution checkpoints fail due to missing transfer/manufacture entries after one correction retry
 - **Backup handoff:** Switch to pre-created backup Work Order `WO-BKP-SM-LL-YYYYMMDD-01`, open its linked stock movement and stock report impact, then continue the demo chain
+
+## Step 4 - FLOW-04: Create Delivery Note for dispatch
+
+Sequence lock: complete this step before any invoice action.
+
+- **ERP action path:** Open submitted sales order -> `Create > Delivery Note`
+- **Live action:**
+  - Confirm delivery quantity and source warehouse
+  - Keep reference family `SM-LL-YYYYMMDD-01`
+  - Save and Submit Delivery Note
+- **Expected output/status:** Delivery Note reaches `Submitted`; Sales Order shows delivered progress and is ready for invoice creation
+- **Status checkpoint to show owner:** `Delivery Note = Submitted` and `Sales Order Delivery Status = To Bill/Completed Delivery`
+- **Owner-language callout:** "This confirms goods are dispatched with quantity accountability, so team commitments become visible movement."
+- **Fallback trigger:** Delivery Note creation or submit is blocked after one correction retry
+- **Backup handoff:** Open pre-created backup delivery note `DN-BKP-SM-LL-YYYYMMDD-01`, confirm it is submitted against the same sales context, then continue to billing
+- **Traceability reference:** Sales Order to Delivery Note follows mapped transition in `sales_order.make_delivery_note`
+
+## Step 5 - FLOW-05: Create Sales Invoice from dispatch
+
+Sequence lock: create invoice only from completed dispatch context.
+
+- **ERP action path:** Open submitted delivery note -> `Create > Sales Invoice` (or from submitted sales order -> `Create > Sales Invoice`)
+- **Live action:**
+  - Confirm invoice item quantities and taxes
+  - Keep reference family `SM-LL-YYYYMMDD-01`
+  - Save and Submit Sales Invoice
+- **Expected output/status:** Sales Invoice reaches `Submitted`; receivable is created and outstanding amount is visible
+- **Status checkpoint to show owner:** `Sales Invoice = Submitted` with non-zero `Outstanding Amount`
+- **Owner-language callout:** "This turns dispatch into billable revenue, so you can see what is earned and what is still to be collected."
+- **Fallback trigger:** Invoice generation or submit is blocked after one correction retry
+- **Backup handoff:** Open pre-created backup sales invoice `SI-BKP-SM-LL-YYYYMMDD-01`, confirm submitted status and linked delivery/order context, then continue to payment recording
+- **Traceability reference:** Delivery Note to Sales Invoice follows mapped transition in `delivery_note.make_sales_invoice` with Sales Order invoice path fallback via `sales_order.make_sales_invoice`
 
 ## Continuity guardrail
 
