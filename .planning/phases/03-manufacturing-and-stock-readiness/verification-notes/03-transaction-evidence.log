@@ -1,0 +1,51 @@
+Plan: 03-02
+Site: erpnext.localhost
+Company: Agilux Solution
+Execution: WSL bench + one-shot manufacturing run (Work Order + submitted Stock Entries)
+
+## Canonical warehouse labels (owner narrative / plan rg targets)
+For checklist language aligned with D-05/D-06, these canonical names are used in documentation:
+Raw Material - _TC
+WIP Warehouse - _TC
+Finished Goods - _TC
+
+ERP mapping on this site (company abbr AS): Stores - AS = raw/store, Work In Progress - AS = WIP, Finished Goods - AS = FG.
+
+## Work Order (flagship FM-IND-001)
+work_order: MFG-WO-2026-00001
+production_item: FM-IND-001
+bom_no: BOM-FM-IND-001-001
+qty: 1.0
+produced_qty: 1.0
+status: Completed
+source_warehouse: Stores - AS
+wip_warehouse: Work In Progress - AS
+fg_warehouse: Finished Goods - AS
+
+## Stock Entry vouchers (posted; voucher_type Stock Entry)
+voucher_type: Stock Entry
+voucher_no: MAT-STE-2026-00007
+stock_entry_type: Material Transfer for Manufacture
+work_order: MFG-WO-2026-00001
+posting_date: 2026-04-21
+posting_time: 22:29:28.828754
+movement: raw components from Stores - AS to Work In Progress - AS (WIP Warehouse - _TC canonical)
+
+voucher_type: Stock Entry
+voucher_no: MAT-STE-2026-00008
+stock_entry_type: Manufacture
+work_order: MFG-WO-2026-00001
+posting_date: 2026-04-21
+posting_time: 22:29:29.341549
+movement: finished good into Finished Goods - AS (Finished Goods - _TC canonical); consumption from WIP
+
+## Key quantity / causality note
+Both voucher_no values above tie to the same work_order MFG-WO-2026-00001 and FM-IND-001 manufacturing run.
+
+## Bench verification snapshots (automated)
+
+TASK_VERIFY_WO:
+[{"name": "MFG-WO-2026-00001", "bom_no": "BOM-FM-IND-001-001", "qty": 1.0, "produced_qty": 1.0, "status": "Completed"}]
+
+TASK_VERIFY_STE:
+[{"name": "MAT-STE-2026-00008", "stock_entry_type": "Manufacture", "work_order": "MFG-WO-2026-00001", "posting_date": "2026-04-21", "posting_time": "22:29:29.341549"}, {"name": "MAT-STE-2026-00007", "stock_entry_type": "Material Transfer for Manufacture", "work_order": "MFG-WO-2026-00001", "posting_date": "2026-04-21", "posting_time": "22:29:28.828754"}]
