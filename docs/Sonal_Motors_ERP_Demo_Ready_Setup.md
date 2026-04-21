@@ -256,6 +256,32 @@ Use this section as the canonical setup script for deterministic demo personas a
 - Functional personas must be denied from core settings and company-level configuration.
 - Keep denied outcomes explicit ("Permission denied" / cannot open page) and capture that in smoke evidence.
 
+### Three-step owner governance walkthrough (USER-03, D-08)
+
+This is the **three-step governance walkthrough** for USER-03: prove roster clarity, permission boundaries, and tangible activity on a real submitted record. **Target duration: under five minutes** (rehearse once with a stopwatch).
+
+**Who presents:** Log in as **Owner/Admin** (`sonal.demo.owner@example.com`) for Steps 1 and 3, and use the **functional persona** only where Step 2 requires a boundary demo. Do **not** read admin passwords aloud.
+
+#### Step 1 — User list: active personas and role assignments (~1 min)
+
+- **Click path:** `Home` → `Users and Permissions` → **User** (list).
+- **Show:** All five demo users are **Enabled**; point at **Roles** (or open one user) so the owner sees Sales, Stores, Manufacturing, and Accounts vs Owner/Admin.
+- **Owner line:** "This is the live roster—who can log in and which responsibility bundle each login carries."
+
+#### Step 2 — Role and permission boundary proof: functional role is not System Manager (~1.5 min)
+
+- **Switch:** Log out; log in as a **functional** persona (e.g. `sonal.demo.sales@example.com`) using the internal shared functional password.
+- **Denied privileged access (explicit):** Attempt a path that must **fail** for that persona—e.g. **`Settings` → `Company`** or **`Users and Permissions` → `User`** / **`Role`**. Expect **no access**, **Not permitted**, or missing menu entries after your tightened rules.
+- **Contrast:** Log back in as **Owner/Admin** and confirm the same areas are reachable for governance (without verbalizing secrets).
+- **Owner line:** "A functional login runs the business lane; it does **not** carry System Manager or company-master control—that separation is by design."
+
+#### Step 3 — Activity proof on a submitted Sales Order or Stock Entry (~2 min)
+
+- **Document pick (real chain):** Open a **submitted Sales Order** from the live owner flow (same `SM-LL-YYYYMMDD-01` family as FLOW-02) **or** a **submitted Stock Entry** used for manufacturing/stock proof (FLOW-03 / stock movement).
+- **Evidence clicks:** On the document, open **Activity** and **Versions** (and **Comments** if used). Point to at least one **timestamped** action with a named user.
+- **Continuity-safe fallback:** If the live Sales Order is unavailable, open submitted backup **`SO-BKP-SM-LL-YYYYMMDD-01`** (or another submitted Sales Order/Stock Entry backup already on site from prep). Do **not** block the walkthrough—pick any submitted document from the same demo story that still shows Activity/Versions.
+- **Owner line:** "Here is the trail on a real document—not a slide—so we can answer who did what, when."
+
 ## Required backup documents for deterministic continuity (FLOW-01 to FLOW-03)
 
 Create and verify these backup artifacts before the owner session:
