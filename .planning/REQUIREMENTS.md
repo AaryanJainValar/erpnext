@@ -18,9 +18,9 @@ Requirements for initial owner/demo release.
 - [x] **FLOW-01**: User can create Quotation for motor product line
 - [x] **FLOW-02**: User can convert Quotation to Sales Order
 - [x] **FLOW-03**: User can create and execute Work Order from BOM-linked item
-- [ ] **FLOW-04**: User can complete dispatch via Delivery Note
-- [ ] **FLOW-05**: User can create Sales Invoice from delivery/order
-- [ ] **FLOW-06**: User can record Payment Entry against invoice
+- [x] **FLOW-04**: User can complete dispatch via Delivery Note
+- [x] **FLOW-05**: User can create Sales Invoice from delivery/order
+- [x] **FLOW-06**: User can record Payment Entry against invoice
 
 ### Stock and Manufacturing Story
 
