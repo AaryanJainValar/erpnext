@@ -2,14 +2,14 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: ready_to_plan
+status: ready_to_execute
 last_updated: "2026-04-21T17:26:35.288Z"
 progress:
   total_phases: 6
   completed_phases: 3
-  total_plans: 6
+  total_plans: 8
   completed_plans: 5
-  percent: 67
+  percent: 62
 ---
 
 # Project State
@@ -38,8 +38,8 @@ See: `.planning/PROJECT.md`
 
 ## Next Action
 
-Run `/gsd-plan-phase 4` for **Buying and Accounts Readiness** (phase context gathered), or `/gsd-next`.
+Run `/gsd-execute-phase 4` for **Buying and Accounts Readiness** (plans `04-01`, `04-02`), or `/gsd-next`.
 
 **Last completed:** Phase 03 — manufacturing-and-stock-readiness (verified) — 2026-04-21
 
-**Last context session:** Phase 04 — buying-and-accounts-readiness — `04-CONTEXT.md` — 2026-04-21
+**Last planning session:** Phase 04 — `04-01-PLAN.md`, `04-02-PLAN.md` — 2026-04-21

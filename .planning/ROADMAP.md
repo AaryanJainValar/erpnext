@@ -56,6 +56,10 @@ Success criteria:
 2. Invoice-to-payment posting trail is visible in ERP records.
 3. GST/compliance story is clearly explained in owner language.
 
+Plans:
+- [ ] 04-01-PLAN.md - Procurement MR/PO seeding, evidence log, buying sections in demo docs
+- [ ] 04-02-PLAN.md - Accounts SI/PE evidence, AR/party proof, GST narrative in demo docs
+
 ### Phase 5: Management Coverage Pack
 Goal: Support wider management Q&A after the live flow.
 Requirements: MGMT-01, MGMT-02, MGMT-03
