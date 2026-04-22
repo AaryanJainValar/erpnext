@@ -9,9 +9,9 @@ Requirements for initial owner/demo release.
 
 ### Branding
 
-- [ ] **BRND-01**: ERP app title and launcher label show "Sonal Motors ERP"
-- [ ] **BRND-02**: Sonal Motors logo appears in app branding assets
-- [ ] **BRND-03**: Website/splash branding aligns with Sonal Motors identity
+- [x] **BRND-01**: ERP app title and launcher label show "Sonal Motors ERP"
+- [x] **BRND-02**: Sonal Motors logo appears in app branding assets
+- [x] **BRND-03**: Website/splash branding aligns with Sonal Motors identity
 
 ### Core Demo Flow (Fast Live)
 
@@ -68,15 +68,15 @@ Deferred to future release.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| BRND-01 | Phase 1 | Pending |
-| BRND-02 | Phase 1 | Pending |
-| BRND-03 | Phase 1 | Pending |
-| FLOW-01 | Phase 2 | Pending |
-| FLOW-02 | Phase 2 | Pending |
-| FLOW-03 | Phase 2 | Pending |
-| FLOW-04 | Phase 2 | Pending |
-| FLOW-05 | Phase 2 | Pending |
-| FLOW-06 | Phase 2 | Pending |
+| BRND-01 | Phase 1 | Done |
+| BRND-02 | Phase 1 | Done |
+| BRND-03 | Phase 1 | Done |
+| FLOW-01 | Phase 2 | Done |
+| FLOW-02 | Phase 2 | Done |
+| FLOW-03 | Phase 2 | Done |
+| FLOW-04 | Phase 2 | Done |
+| FLOW-05 | Phase 2 | Done |
+| FLOW-06 | Phase 2 | Done |
 | MFG-01 | Phase 3 | Done |
 | MFG-02 | Phase 3 | Done |
 | MFG-03 | Phase 3 | Done |
@@ -97,4 +97,4 @@ Deferred to future release.
 
 ---
 *Requirements defined: 2026-04-21*
-*Last updated: 2026-04-22 after Phase 6 human UAT approval (USER-01, USER-02, USER-03)*
+*Last updated: 2026-04-22 — traceability reconciled for all v1 IDs; Phase 2 human UAT approved; milestone audit `.planning/v1.0-MILESTONE-AUDIT.md`*

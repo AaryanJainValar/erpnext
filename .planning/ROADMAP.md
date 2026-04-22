@@ -80,19 +80,11 @@ Success criteria:
 2. Each demo user can access relevant docs/modules while restricted from unrelated sensitive areas.
 3. Owner/admin can review role assignments and user activity context for governance confidence.
 
+Plans:
+- [x] 06-01-PLAN.md - Provision deterministic demo users, role boundaries, and role-wise smoke checklist
+- [x] 06-02-PLAN.md - Build owner governance walkthrough, activity proof cues, and optional access-log narrative
+
 ## Notes
 
 <!-- Tier C is intentionally deferred for post-demo expansion -->
 <!-- Deferred: Assets, HR/Payroll, Support -->
-
-
-### Phase 6: Add user management and role-based permissions
-
-**Goal:** Prepare role-based user management for owner-ready governance demo.
-**Requirements**: USER-01, USER-02, USER-03
-**Depends on:** Phase 5
-**Plans:** 2/2 plans complete
-
-Plans:
-- [x] 06-01-PLAN.md - Provision deterministic demo users, role boundaries, and role-wise smoke checklist
-- [x] 06-02-PLAN.md - Build owner governance walkthrough, activity proof cues, and optional access-log narrative

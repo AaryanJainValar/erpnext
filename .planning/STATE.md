@@ -31,6 +31,8 @@ See: `.planning/PROJECT.md`
 
 ### Roadmap Evolution
 
+- v1.0 milestone audit recorded: `.planning/v1.0-MILESTONE-AUDIT.md` (passed) — 2026-04-22
+- Planning reconciliation: REQUIREMENTS traceability, PROJECT Validated, Phase 2 HUMAN-UAT/VERIFICATION closed — 2026-04-22
 - Phase 6 added: Add user management and role-based permissions
 - Phase 1 completed: Sonal Branding and Identity
 - Phase 3 completed: Manufacturing and Stock Readiness (human UAT approved)
@@ -43,7 +45,7 @@ See: `.planning/PROJECT.md`
 
 ## Next Action
 
-Phase 6 human UAT approved (2026-04-22). Milestone v1.0 phases are complete. Run **`/gsd-complete-milestone`** when you want to archive the milestone and prep the next version.
+Milestone v1.0 pre-close audit passed (2026-04-22). Run **`/gsd-complete-milestone`** when you want to archive the milestone, tag v1.0, and prep the next version.
 
 **Last completed:** Phase 06 — add-user-management-and-role-based-permissions — plan `06-02` (USER-03 governance walkthrough docs) — 2026-04-22
 

@@ -12,16 +12,16 @@ Show Sonal Motors owner that end-to-end operations can be tracked and managed in
 
 ### Validated
 
+- Branded Sonal Motors ERP interface: title, launcher label, logo, splash/favicon/email branding (`erpnext/hooks.py`, `erpnext/desktop_icon/erpnext.json`, public logo asset) and setup narrative (**Phase 1: Sonal Branding and Identity** — `BRND-01`, `BRND-02`, `BRND-03`)
+- Fast live owner demo flow scripted end-to-end with continuity rules (**Phase 2: Fast Live Owner Flow** — `FLOW-01` through `FLOW-06`; human dry-run approved 2026-04-22)
 - Sonal product-family-aligned item groups, flagship BOM, and stock-report proof narrative (**Phase 3: Manufacturing and Stock Readiness** — `MFG-01`, `MFG-02`, `MFG-03`)
 - Buying + accounts + GST demo narrative and evidence artifacts (**Phase 4: Buying and Accounts Readiness** — `BUY-01`, `ACC-01`, `ACC-02`)
+- Tier A management coverage and Tier B CRM + Quality demo points in canonical docs (**Phase 5: Management Coverage Pack** — `MGMT-01`, `MGMT-02`, `MGMT-03`)
 - Demo user roster, role/permission matrix, smoke checklist, and owner governance walkthrough in canonical docs (**Phase 6: User Management and Permissions** — `USER-01`, `USER-02`, `USER-03`; human UAT approved 2026-04-22)
 
 ### Active
 
-- [ ] Branded Sonal Motors ERP interface (logo/title/site identity)
-- [ ] Fast live owner demo flow: Quotation -> Sales Order -> Work Order -> Delivery -> Invoice -> Payment
-- [ ] Broader management coverage for Stock, Manufacturing, Buying, Selling, Accounts
-- [ ] Tier B showcase: CRM and Quality snapshots
+- None for v1.0 scope — all tracked v1 requirements are validated. Use `/gsd-new-milestone` to define v2 goals (see REQUIREMENTS v2 / Out of Scope).
 
 ### Out of Scope
 
@@ -48,9 +48,9 @@ Show Sonal Motors owner that end-to-end operations can be tracked and managed in
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Use dual-track demo strategy (fast flow + broad management coverage) | Balances live storytelling with management confidence | - Pending |
-| Keep Tier C modules as deferred in planning docs | Avoids clutter in owner demo while preserving future roadmap | - Pending |
-| Prioritize standard ERPNext process fit over heavy customization | Faster readiness, lower implementation risk | - Pending |
+| Use dual-track demo strategy (fast flow + broad management coverage) | Balances live storytelling with management confidence | Adopted for v1; see runbook + management pack in docs |
+| Keep Tier C modules as deferred in planning docs | Avoids clutter in owner demo while preserving future roadmap | Confirmed in ROADMAP notes and REQUIREMENTS v2 |
+| Prioritize standard ERPNext process fit over heavy customization | Faster readiness, lower implementation risk | Confirmed; demo is ERPNext-first with documentation-led configuration |
 
 ## Evolution
 
@@ -70,4 +70,4 @@ After each milestone:
 4. Update Context with current state
 
 ---
-*Last updated: 2026-04-22 after Phase 6 (user management and permissions) execution and human UAT approval*
+*Last updated: 2026-04-22 — v1.0 requirements consolidated under Validated; milestone pre-close audit `.planning/v1.0-MILESTONE-AUDIT.md`*

@@ -106,8 +106,6 @@ ERPNext UI login and permission checks were not executed (no bench/site in this 
 | USER-02 | 06-01-PLAN | RBAC so each user sees relevant workflows; restricted elsewhere | ✓ SATISFIED (doc) | Matrix + denied zones + smoke checklist |
 | USER-03 | 06-02-PLAN | Owner/admin review boundaries and activity trail | ✓ SATISFIED (doc) | Three-step walkthrough + D-09 optional Access Log + D-10 bullets |
 
-**Note:** `.planning/REQUIREMENTS.md` traceability table still lists USER-01 and USER-02 as "Pending" for Phase 6 while checkboxes for USER-01–USER-03 are marked done — **metadata drift** in REQUIREMENTS.md, not a gap in Phase 06 content. Recommend updating traceability rows to "Done" when milestone is closed.
-
 ### Anti-Patterns Found
 
 | File | Line | Pattern | Severity | Impact |
