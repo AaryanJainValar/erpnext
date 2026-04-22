@@ -1,0 +1,29 @@
+---
+phase: 
+plan: 
+type: execute
+wave: 1
+depends_on: []
+files_modified: []
+autonomous: true
+requirements: []
+must_haves:
+  truths: []
+  artifacts: []
+  key_links: []
+---
+
+<objective>
+</objective>
+
+<context>
+</context>
+
+<tasks>
+</tasks>
+
+<verification>
+</verification>
+
+<success_criteria>
+</success_criteria>
